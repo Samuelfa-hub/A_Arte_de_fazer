@@ -1,0 +1,75 @@
+/* Importação da fonte do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+/* Estilos gerais */
+body {
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4; /* Fundo cinza claro */
+    color: #333; /* Cor do texto */
+}
+
+/* Cabeçalho principal com imagem de fundo */
+.hero {
+    position: relative;
+    height: 400px; /* Altura do cabeçalho */
+    background-image: url(./assets/Asset_test.jpg); /* Substitua por sua imagem */
+    background-size: cover;
+    background-position: center;
+    color: #fff; /* Cor do texto no cabeçalho */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.5); /* Fundo semi-transparente para o título */
+    padding: 20px 40px;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para o texto */
+}
+
+/* Container principal para o conteúdo */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content-section {
+    background-color: #fff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px; /* Cantos arredondados */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra leve */
+}
+
+.content-section h2 {
+    font-size: 2em;
+    color: #004d40; /* Cor de destaque para os títulos */
+    border-bottom: 2px solid #004d40;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+p {
+    font-size: 1.1em;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #f4f4f4;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
